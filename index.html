@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+
+<body id="main">
+    <form action="" method="get">
+        <div class="wrapper">
+            <h1>Login</h1>
+            <div class="form_group">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="Email address" required>
+            </div>
+            <div class="form_group">
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password" placeholder="Password" required>
+            </div>
+            <label><input type="checkbox">Remember me</label>
+            <div class="login">
+                <button class="btn" type="submit">Login</button>
+            </div>
+            <p>Don't have an Account?<a href="#">Sign up</a></p>
+        </div>
+    </form>
+
+    <button onclick="dark()" class="btn2">Dark mode</button>
+
+    <script>
+        function dark() {
+            var x = document.getElementById("main");
+            if (x === "main") {
+                x.className += " response"
+            } else {
+                x = "main"
+            }
+        }
+    </script>
+</body>
+
+</html>
